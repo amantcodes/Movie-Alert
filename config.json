@@ -1,9 +1,8 @@
 {
   "detector": "venue_date",
-  "movie": "Avengers: Doomsday",
-  "requested_date": "20261217",
-  "venue_code": "RAKK",
-  "venue_label": "Rakki Cinemas: OMR, Kelambakkam",
-  "url_template": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526287/{date}",
-  "min_references": 10
+  "movie": "Dune: Part Three (IMAX)",
+  "requested_date": "20261221",
+  "venue_code": "PVPU",
+  "venue_label": "PVR IMAX with Laser - Priya, Delhi",
+  "url_template": "https://in.bookmyshow.com/movies/national-capital-region-ncr/dune-part-three/buytickets/ET00491771/{date}"
 }
